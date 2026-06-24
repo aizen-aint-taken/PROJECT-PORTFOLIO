@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ely Gian Ga — Developer & Designer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────────────────── -->
+  <nav id="nav">
+    <a href="#hero" class="display"
+       style="font-size:1.1rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:0.02em;">
+      AR
+    </a>
+    <div style="display:flex;gap:2.5rem;align-items:center;">
+      <a href="#work"    class="nav-link">Work</a>
+      <a href="#skills"  class="nav-link">Skills</a>
+      <a href="#about"   class="nav-link">About</a>
+      <a href="#contact" class="nav-link"
+         style="color:var(--accent);border:1px solid var(--accent);padding:0.4rem 1rem;">
+        Hire me
+      </a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-bg-line"></div>
+
+    <p class="hero-eyebrow mono" id="eyebrow">// Full-stack Developer &amp; UI Designer</p>
+
+    <h1 class="hero-name" id="heroName" aria-label="Ely Gian Ga"></h1>
+
+    <p class="hero-role" id="heroRole">
+      I build interfaces that feel inevitable — precise engineering, editorial craft,
+      and the kind of detail people notice without knowing why.
+    </p>
+
+    <a href="#work" class="hero-cta" id="heroCta">
+      View my work
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8h10M9 4l4 4-4 4"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ── MARQUEE ──────────────────────────────────────────── -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- ── WORK ─────────────────────────────────────────────── -->
+  <section id="work" style="padding-top:5rem;padding-bottom:0;padding-left:0;padding-right:0;">
+    <div style="padding:0 2.5rem 3rem;">
+      <div class="section-label">Selected work</div>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </section>
+
+  <!-- ── SKILLS ───────────────────────────────────────────── -->
+  <section id="skills">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div class="section-label reveal">Capabilities</div>
+      <div class="skills-grid reveal" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ────────────────────────────────────────────── -->
+  <section id="about">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div class="section-label reveal">About me</div>
+      <div class="about-grid">
+
+        <!-- Portrait placeholder -->
+        <div class="about-photo reveal">
+          <div class="about-photo-inner">
+            <svg viewBox="0 0 400 533" xmlns="http://www.w3.org/2000/svg"
+                 width="100%" height="100%" style="display:block;">
+              <defs>
+                <linearGradient id="photoGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%"   stop-color="#dde4f5"/>
+                  <stop offset="100%" stop-color="#c5cfe8"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="533" fill="url(#photoGrad)"/>
+              <ellipse cx="200" cy="170" rx="70" ry="78" fill="#a8b8d8"/>
+              <path d="M80 533 Q80 340 200 340 Q320 340 320 533Z" fill="#a8b8d8"/>
+              <line x1="0"   y1="266" x2="400" y2="266" stroke="#2D5BE3" stroke-width="0.5" opacity="0.25"/>
+              <line x1="200" y1="0"   x2="200" y2="533" stroke="#2D5BE3" stroke-width="0.5" opacity="0.25"/>
+              <text x="200" y="520" text-anchor="middle"
+                    font-family="JetBrains Mono,monospace" font-size="10"
+                    fill="#5A5F7A" letter-spacing="3">Ely Gian</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="reveal">
+          <h2 class="about-heading">
+            Craft over<br/>
+            <em style="color:var(--accent);">everything.</em>
+          </h2>
+          <p class="about-text">
+I'm a newly graduated full-stack developer with a designer's eye, based in the Philippines. Through academic projects, internships, and personal work, I've built digital products from concept to deployment while developing a strong foundation in both frontend and backend technologies.
+
+My work sits at the boundary of engineering rigor and aesthetic instinct. I care deeply about performance, accessibility, and the tiny details that make an interface feel thoughtful. I'm eager to apply my skills in real-world environments, collaborate with talented teams, and continue growing as a developer and designer.          </p>
+          <p class="about-text" style="margin-top:1.25rem;">
+            My work sits at the boundary of engineering rigor and aesthetic instinct.
+            I care deeply about performance, accessibility, and the tiny details that
+            make an interface feel thoughtful.
+          </p>
+          <div class="stat-row">
+            <div>
+              <div class="stat-num">6<span>+</span></div>
+              <div class="stat-lbl">Years building</div>
+            </div>
+            <div>
+              <div class="stat-num">40<span>+</span></div>
+              <div class="stat-lbl">Projects shipped</div>
+            </div>
+            <div>
+              <div class="stat-num">12<span>+</span></div>
+              <div class="stat-lbl">Happy clients</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ───────────────────────────────────────────── -->
+  <section id="contact">
+    <div style="max-width:800px;margin:0 auto;" class="reveal">
+      <p class="mono"
+         style="font-size:0.7rem;letter-spacing:0.2em;color:var(--accent);margin-bottom:2rem;">
+        // Let's work together
+      </p>
+      <h2 class="contact-heading">Got something<br/>interesting?</h2>
+      <p class="contact-sub">
+        I'm available for freelance projects, consulting, and full-time roles.
+        Let's make something worth making.
+      </p>
+      <a href="mailto:hello@alexrivera.dev" class="contact-email">gaelygian79@gmail.com</a>
+      <div class="social-row">
+        <a href="#" class="social-link">GitHub</a>
+        <a href="#" class="social-link">LinkedIn</a>
+        <a href="#" class="social-link">Dribbble</a>
+        <a href="#" class="social-link">Twitter/X</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ───────────────────────────────────────────── -->
+  <footer>
+    <span class="footer-copy">© 2026 Ely Gian Ga. Crafted with precision.</span>
+    <span class="footer-copy mono" style="font-size:0.65rem;">v1.0.0</span>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+
+</body>
+</html>
